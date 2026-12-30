@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ee">
+  <meta name="description" content="Find a dinner spot in Helsinki where everyone has a train home, even after one missed ride. Explore a fixed Friday timetable.">
+  <title>Last Table · Dinner by rail in Helsinki</title>
+  <style>/* STYLE */</style>
+  <!-- FONT LICENSES -->
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <h1><svg viewBox="0 0 40 40" aria-hidden="true">
+        <rect width="40" height="40" rx="11" fill="#e55732"/>
+        <circle cx="20" cy="20" r="13" fill="none" stroke="#fffae8" stroke-width="2.6"/>
+        <path d="M20 10v10l6 3M10 30l-3 3m23-3 3 3" stroke="#fffae8" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+        <circle cx="20" cy="20" r="2.5" fill="#fffae8"/></svg>
+        Last Table</h1>
+      <span class="city">Helsinki <i></i> 8 Jan 2027</span>
+      <nav><button id="about">How it works</button><button class="solid" id="copy">Copy plan</button></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <h2>Where can we stay the longest?</h2>
+      <p>Pick everyone's station and curfew. Find time for dinner, even if someone misses a ride home.</p>
+    </div>
+    <div class="layout">
+      <aside aria-label="Trip settings">
+        <div class="between"><h3>Your group</h3><button id="reset" class="muted">Reset</button></div>
+        <div id="guests"></div>
+        <button id="add">+ &nbsp;Add person</button>
+        <details id="timing">
+          <summary>Walking &amp; transfers</summary>
+          <label>Walk to dinner, each way <select id="walk"></select></label>
+          <label>Change or miss a train <select id="buffer"></select></label>
+        </details>
+      </aside>
+      <section aria-label="Dinner plan">
+        <div class="switch" role="group" aria-label="Return policy">
+          <button id="protected">With a backup</button>
+          <button id="plain">Last possible ride</button>
+        </div>
+        <div class="sr" role="status" id="status"></div>
+        <div id="results"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap">
+    <span>Friday timetable sample · 25 stops · No live updates</span>
+    <span>Adapted from <a href="https://www.hsl.fi/en/hsl/open-data">© HSL 2026</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> &nbsp; / &nbsp; <a href="https://github.com/noetherveil-ctrl/last-table">Source</a></span>
+  </footer>
+  <dialog id="info" aria-labelledby="info-title">
+    <form method="dialog"><button aria-label="Close">×</button></form>
+    <h2 id="info-title">One Friday in Helsinki</h2>
+    <p>This is a timetable experiment for 8 January 2027. It covers 25 stops on the metro, commuter trains and light rail line 15 between 17:00 and 02:00. No buses, live delays or restaurant opening hours. Check <a href="https://www.hsl.fi/en">HSL</a> before travelling.</p>
+    <h3>Same station both ways</h3>
+    <p>“Ready at” is the earliest time you can board at your home station. “Home by” is when you need to be back at that station. Times after midnight are on Saturday. The walk between the station and the table counts both ways.</p>
+    <h3>One missed departure on the way home</h3>
+    <p>With a backup, each person can miss any one boarding on their planned way home, including a transfer. There must be a later route from that stop within their deadline. The time to change platforms applies after a miss too. Missing two rides or losing a whole line is outside the model.</p>
+    <h3>How the ranking works</h3>
+    <p>Dinner starts when the last person arrives and ends when the first needs to leave. We rank by minutes together, then by later finish. Everyone else can wait for their own departure. Helsinki Central combines the rail and Rautatientori metro platforms. Transfer times are an adjustable estimate.</p>
+    <p>Everything runs on your device. Copy plan includes the chosen stations and times.</p>
+  </dialog>
+  <dialog id="manual"><form method="dialog"><button aria-label="Close">×</button></form>
+    <h3>Copy your plan</h3><textarea readonly aria-label="Dinner plan"></textarea></dialog>
+  <noscript>Enable JavaScript to compare the 25 stations. All calculations run locally.</noscript>
+  <script>/* SCRIPT */</script>
+</body>
+</html>
