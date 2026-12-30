@@ -7,9 +7,9 @@ I tried this with one Friday evening in Helsinki. Pick two to six home
 stations, set when each person can leave and when they need to be back.
 Last Table ranks meeting points by **minutes everyone can spend together**.
 
-[Open the demo](https://noetherveil-ctrl.github.io/last-table/) · [Download the offline page](https://github.com/noetherveil-ctrl/last-table/raw/refs/heads/main/docs/index.html)
+[Download Last Table](https://github.com/noetherveil-ctrl/last-table/releases/download/v1.0.0/last-table.html) and open the HTML file in a browser. It works offline.
 
-[![Three friends can meet near Helsinki Central from 19:18 to 23:08 and still have a backup ride home.](docs/preview.jpg)](https://noetherveil-ctrl.github.io/last-table/)
+![Three friends can meet near Helsinki Central from 19:18 to 23:08 and still have a backup ride home.](docs/preview.jpg)
 
 ## What a backup costs
 
